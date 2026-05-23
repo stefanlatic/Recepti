@@ -1,0 +1,15 @@
+.card {
+    padding: 20px;
+    border-radius: 8px;
+    margin: 10px;
+    background-color: #444;
+    color:white;
+    box-shadow: 0 0 6px #444;
+}
+.card h2 {
+    color: rgb(218, 89, 89);
+}
+
+.card:hover {
+    background-color: #555;
+}

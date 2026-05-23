@@ -22,6 +22,8 @@ const initialRecipes = [
         servings: "4",
         likes: 124,
         dislikes: 3,
+        liked: false,
+        disliked: false,
         comments: [
             { id: "c1", user: "Marko", text: "Konačno recept bez pavlake! Savršena tekstura sosa." },
             { id: "c2", user: "Jelena", text: "Pravila večeras, cela porodica je oduševljena." }
@@ -50,6 +52,8 @@ const initialRecipes = [
         servings: "4",
         likes: 89,
         dislikes: 5,
+        liked: false,
+        disliked: false,
         comments: [
             { id: "c3", user: "Nikola", text: "Trik sa udubljenjem u centru zapravo radi, ispali su ravni!" }
         ]
@@ -77,6 +81,8 @@ const initialRecipes = [
         servings: "6",
         likes: 56,
         dislikes: 2,
+        liked: false,
+        disliked: false,
         comments: [
             { id: "c4", user: "Milica", text: "Muskatni oraščić daje neverovatnu aromu." }
         ]
@@ -105,6 +111,8 @@ const initialRecipes = [
         servings: "3",
         likes: 112,
         dislikes: 8,
+        liked: false,
+        disliked: false,
         comments: [
             { id: "c5", user: "Stefan", text: "Brzo i preukusno, savršen ručak za radni dan." }
         ]
@@ -133,6 +141,8 @@ const initialRecipes = [
         servings: "2",
         likes: 74,
         dislikes: 1,
+        liked: false,
+        disliked: false,
         comments: [
             { id: "c6", user: "Ana", text: "Drago mi je da neko ne stavlja zelenu salatu u pravu grčku!" }
         ]
@@ -161,6 +171,8 @@ const initialRecipes = [
         servings: "4",
         likes: 210,
         dislikes: 4,
+        liked: false,
+        disliked: false,
         comments: [
             { id: "c7", user: "Darko", text: "Pekao sam tačno 11 minuta, ispao je savršeno tečan unutra." },
             { id: "c8", user: "Maja", text: "Moj omiljeni brzi dezert za goste." }
@@ -189,6 +201,8 @@ const initialRecipes = [
         servings: "1",
         likes: 45,
         dislikes: 0,
+        liked: false,
+        disliked: false,
         comments: []
     },
     {
@@ -216,6 +230,8 @@ const initialRecipes = [
         servings: "3",
         likes: 93,
         dislikes: 3,
+        liked: false,
+        disliked: false,
         comments: [
             { id: "c9", user: "Ivan", text: "Ključ je stvarno u stalnom mešanju i dodavanju bujona pomalo." }
         ]
@@ -243,6 +259,8 @@ const initialRecipes = [
         servings: "1",
         likes: 62,
         dislikes: 6,
+        liked: false,
+        disliked: false,
         comments: [
             { id: "c10", user: "Sanja", text: "Super doručak, često dodam i mericu proteina." }
         ]
@@ -270,6 +288,8 @@ const initialRecipes = [
         servings: "4",
         likes: 105,
         dislikes: 2,
+        liked: false,
+        disliked: false,
         comments: [
             { id: "c11", user: "Katarina", text: "Savršen prilog za filmsko veče!" }
         ]
