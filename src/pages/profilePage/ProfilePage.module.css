@@ -1,45 +1,76 @@
 .profile section {
     margin: 30px;
 }
-.profile a{
+
+.profile a {
     position: fixed;
     right: 20px;
     top: 10px;
     z-index: 0;
     margin: 10px;
-    border: 1px solid white;
-   background-color: rgb(218, 89, 89);
-   color: white;
-   padding: 5px 10px;
+    border: 3px solid transparent;
+    background-color: rgb(218, 89, 89);
+    border-radius: 5px;
+    color: black;
+    cursor: pointer;
+    padding: 5px 10px;
     border-radius: 10px;
 }
-.profile a:hover{
+
+.profile a:hover {
     background-color: rgb(211, 119, 119);
+    border: 1px solid transparent;
 }
-.recipeTitle{
+
+.recipeTitle {
     color: rgb(218, 89, 89);
     margin-top: 40px;
     font-size: x-large;
     margin-bottom: 20px;
 }
+
 .btn {
-  padding: 10px 16px;
-  border: 3px solid transparent;
-  background-color: rgb(218, 89, 89);
-  border-radius: 5px;
-  color: black;
-  cursor: pointer;
-  margin-right: 10px;
-  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 10px 16px;
+    border: 3px solid transparent;
+    background-color: rgb(218, 89, 89);
+    border-radius: 5px;
+    color: black;
+    cursor: pointer;
+    margin-right: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 .active {
-  border: 3px solid rgb(186, 215, 186);
-
+    border: 3px solid rgb(186, 215, 186);
 }
+.btn:hover {
+     background-color: rgb(211, 119, 119);
+}
+
+.commentInputs input {
+    width: 500px;
+    height: 40px;
+    font-size: large;
+    margin-top: 15px;
+    padding-left: 5px;
+}
+
 .comment {
-    border:  1px solid #eee;
+    margin-top: 20px;
+    border: 1px solid #eee;
     border-radius: 8px;
     box-shadow: 0 0 6px #edd;
-    padding: 15px;
+    padding-bottom: 10px;
+}
+
+.saveComment {
+    border: 3px solid transparent;
+    background-color: rgb(218, 89, 89);
+    border-radius: 5px;
+    color: black;
+    cursor: pointer;
+}
+.saveComment:hover {
+    background-color: rgb(211, 119, 119);
+    border: 1px solid transparent;
 }

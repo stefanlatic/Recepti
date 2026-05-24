@@ -40,9 +40,9 @@ function ProfilePage() {
             <h2>Komentari</h2>
             <div className={styles.commentInputs}>
                 <form onSubmit={e => e.preventDefault()}>
-                    <input value={user} onChange={e => setUser(e.target.value)} type="text" placeholder='user' /> <br />
-                    <input value={text} onChange={e => setText(e.target.value)} type="text" placeholder='comment' /> <br />
-                    <input type="submit" value="Save Comment" />
+                    <input value={user} onChange={e => setUser(e.target.value)} type="text" placeholder='Vase ime' /> <br />
+                    <input value={text} onChange={e => setText(e.target.value)} type="text" placeholder='Komentar' /> <br />
+                    <input className={styles.saveComment} type="submit" value="Sacuvaj komentar" />
                 </form>
             </div>
             {current.comments.map(c => (
@@ -50,7 +50,7 @@ function ProfilePage() {
                     <h4>{c.user}</h4>
                     <p>{c.text}</p>
                 </div>
-            ))}
+            ))} 
         </section>
     </div>
   )
