@@ -293,8 +293,299 @@ const initialRecipes = [
         comments: [
             { id: "c11", user: "Katarina", text: "Savršen prilog za filmsko veče!" }
         ]
-    }
-];
+    },
+    {
+    id: "11",
+    title: "Punjene Paprike",
+    description: "Tradicionalno domaće jelo sa paprikama punjenim mlevenim mesom i pirinčem u paradajz sosu.",
+    ingredients: [
+        "8 paprika babura",
+        "500g mlevenog mesa",
+        "100g pirinča",
+        "1 glavica crnog luka",
+        "700ml paradajz sosa",
+        "So, biber, peršun"
+    ],
+    steps: [
+        "Izdubite paprike i uklonite semenke.",
+        "Pomešajte meso, pirinač i sitno seckan luk.",
+        "Začinite solju, biberom i peršunom.",
+        "Napunite paprike smesom i poređajte u šerpu.",
+        "Prelijte paradajz sosom i kuvajte oko 50 minuta."
+    ],
+    prepTime: "60 min",
+    servings: "4",
+    likes: 118,
+    dislikes: 6,
+    liked: false,
+    disliked: false,
+    comments: [
+        { id: "c12", user: "Jovan", text: "Baš kao kod bake." }
+    ]
+},
+{
+    id: "12",
+    title: "Palačinke sa Eurokremom",
+    description: "Tanke domaće palačinke punjene eurokremom.",
+    ingredients: [
+        "2 jaja",
+        "300ml mleka",
+        "200g brašna",
+        "1 kašika ulja",
+        "Eurokrem",
+        "Prstohvat soli"
+    ],
+    steps: [
+        "Umutite jaja i mleko.",
+        "Dodajte brašno i so.",
+        "Ispecite tanke palačinke.",
+        "Premažite eurokremom.",
+        "Uvijte i poslužite."
+    ],
+    prepTime: "20 min",
+    servings: "4",
+    likes: 166,
+    dislikes: 2,
+    liked: false,
+    disliked: false,
+    comments: [
+        { id: "c13", user: "Tamara", text: "Nikad ih dosta." }
+    ]
+},
+{
+    id: "13",
+    title: "Pasulj Prebranac",
+    description: "Bogato pečeno jelo od pasulja i luka.",
+    ingredients: [
+        "500g pasulja",
+        "4 glavice luka",
+        "2 kašike aleve paprike",
+        "Lovorov list",
+        "Ulje",
+        "So i biber"
+    ],
+    steps: [
+        "Skuvajte pasulj.",
+        "Propržite luk dok ne omekša.",
+        "Dodajte alevu papriku.",
+        "Pomešajte sa pasuljem.",
+        "Zapecite u rerni 35 minuta."
+    ],
+    prepTime: "90 min",
+    servings: "6",
+    likes: 97,
+    dislikes: 4,
+    liked: false,
+    disliked: false,
+    comments: [
+        { id: "c14", user: "Bojan", text: "Savršeno uz kiseli kupus." }
+    ]
+},
+{
+    id: "14",
+    title: "Pica Margarita",
+    description: "Klasična italijanska pica sa paradajz sosom i mocarelom.",
+    ingredients: [
+        "Testo za picu",
+        "200ml paradajz sosa",
+        "250g mocarele",
+        "Bosiljak",
+        "Maslinovo ulje",
+        "So"
+    ],
+    steps: [
+        "Razvucite testo.",
+        "Premažite sosom.",
+        "Dodajte mocarelu.",
+        "Pecite na 230°C oko 12 minuta.",
+        "Pospite bosiljkom."
+    ],
+    prepTime: "25 min",
+    servings: "2",
+    likes: 187,
+    dislikes: 3,
+    liked: false,
+    disliked: false,
+    comments: [
+        { id: "c15", user: "Sara", text: "Jednostavno i preukusno." }
+    ]
+},
+{
+    id: "15",
+    title: "Musaka sa Krompirom",
+    description: "Domaća musaka sa slojevima krompira i mlevenog mesa.",
+    ingredients: [
+        "700g krompira",
+        "500g mlevenog mesa",
+        "1 luk",
+        "2 jaja",
+        "200ml mleka",
+        "So i biber"
+    ],
+    steps: [
+        "Isecite krompir na kolutove.",
+        "Propržite luk i meso.",
+        "Ređajte slojeve.",
+        "Prelijte jajima i mlekom.",
+        "Pecite 45 minuta."
+    ],
+    prepTime: "60 min",
+    servings: "5",
+    likes: 144,
+    dislikes: 5,
+    liked: false,
+    disliked: false,
+    comments: [
+        { id: "c16", user: "Milan", text: "Odlična." }
+    ]
+},
+{
+    id: "16",
+    title: "Cezar Salata",
+    description: "Popularna salata sa piletinom i hrskavim krutonima.",
+    ingredients: [
+        "Pileći file",
+        "Rimska salata",
+        "Parmezan",
+        "Krutoni",
+        "Cezar dresing",
+        "Biber"
+    ],
+    steps: [
+        "Ispecite piletinu.",
+        "Operite salatu.",
+        "Dodajte krutone.",
+        "Pomešajte sa dresingom.",
+        "Pospite parmezanom."
+    ],
+    prepTime: "15 min",
+    servings: "2",
+    likes: 81,
+    dislikes: 2,
+    liked: false,
+    disliked: false,
+    comments: [
+        { id: "c17", user: "Ivana", text: "Super lagan obrok." }
+    ]
+},
+{
+    id: "17",
+    title: "Gulaš od Junetine",
+    description: "Sporo kuvano meso u bogatom sosu.",
+    ingredients: [
+        "700g junetine",
+        "2 luka",
+        "2 šargarepe",
+        "Paradajz pire",
+        "Lovor",
+        "So i biber"
+    ],
+    steps: [
+        "Iseckajte meso.",
+        "Propržite luk.",
+        "Dodajte junetinu.",
+        "Sipajte vodu i začine.",
+        "Kuvajte 2 sata."
+    ],
+    prepTime: "130 min",
+    servings: "6",
+    likes: 132,
+    dislikes: 4,
+    liked: false,
+    disliked: false,
+    comments: [
+        { id: "c18", user: "Petar", text: "Topi se u ustima." }
+    ]
+},
+{
+    id: "18",
+    title: "Tiramisu",
+    description: "Kremasti italijanski desert sa kafom i piškotama.",
+    ingredients: [
+        "250g maskarponea",
+        "Piškote",
+        "Espreso kafa",
+        "2 jaja",
+        "Šećer",
+        "Kakao"
+    ],
+    steps: [
+        "Umutite jaja i šećer.",
+        "Dodajte maskarpone.",
+        "Natopite piškote kafom.",
+        "Ređajte slojeve.",
+        "Pospite kakaom."
+    ],
+    prepTime: "30 min",
+    servings: "6",
+    likes: 214,
+    dislikes: 3,
+    liked: false,
+    disliked: false,
+    comments: [
+        { id: "c19", user: "Maja", text: "Omiljeni desert." }
+    ]
+},
+{
+    id: "19",
+    title: "Pohovani Kačkavalj",
+    description: "Hrskavi kačkavalj sa zlatnom koricom.",
+    ingredients: [
+        "300g kačkavalja",
+        "2 jaja",
+        "Brašno",
+        "Prezle",
+        "Ulje",
+        "So"
+    ],
+    steps: [
+        "Isecite kačkavalj.",
+        "Uvaljajte u brašno.",
+        "Potopite u jaja.",
+        "Uvaljajte u prezle.",
+        "Pržite dok ne porumeni."
+    ],
+    prepTime: "15 min",
+    servings: "3",
+    likes: 90,
+    dislikes: 1,
+    liked: false,
+    disliked: false,
+    comments: [
+        { id: "c20", user: "Luka", text: "Nestane za minut." }
+    ]
+},
+{
+    id: "20",
+    title: "Voćna Salata",
+    description: "Osvežavajući miks sezonskog voća.",
+    ingredients: [
+        "Jagode",
+        "Banane",
+        "Kivi",
+        "Grožđe",
+        "Pomorandža",
+        "Med"
+    ],
+    steps: [
+        "Operite voće.",
+        "Isecite na komade.",
+        "Pomešajte u činiji.",
+        "Dodajte malo meda.",
+        "Poslužite hladno."
+    ],
+    prepTime: "10 min",
+    servings: "4",
+    likes: 71,
+    dislikes: 0,
+    liked: false,
+    disliked: false,
+    comments: [
+        { id: "c21", user: "Nina", text: "Baš osvežava." }
+    ]
+}
+
+]
 
 
 export default initialRecipes;

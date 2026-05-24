@@ -6,7 +6,8 @@ import receptiReducer from './reducers/receptiReducer'
 
 function App() {
   const [recepti, dispatch] = useReducer(receptiReducer,initialRecipes)
-  
+
+
   return (
     <div>
       <Outlet context={{ recepti, dispatch }} />
